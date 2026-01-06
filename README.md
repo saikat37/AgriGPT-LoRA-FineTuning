@@ -23,5 +23,3 @@ https://colab.research.google.com/drive/1g-vf2IAcV8H7VnOtNGGLGd9t2FUFjBs9?usp=sh
 
 ---
 
-## 📦 Base Model
-
